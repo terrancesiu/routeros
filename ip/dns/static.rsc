@@ -22,7 +22,6 @@ add comment=speedtest forward-to=1.0.0.1 match-subdomain=yes name=ooklaserver.ne
 add comment=speedtest forward-to=1.0.0.1 match-subdomain=yes name=dnsleaktest.com type=FWD
 add comment=MikroTik forward-to=1.0.0.1 regexp="(upgrade|download|help)\\.mikrotik\\." type=FWD
 add comment=Cloudflare forward-to=1.0.0.1 regexp="(^|\\.)(speed|cdn)\\.cloudflare\\." type=FWD
-add comment=OneDrive forward-to=1.0.0.1 regexp="(^|\\.)(storage|mail|onedrive)\\.live\\." type=FWD
 add comment=Oracle forward-to=1.0.0.1 regexp="(^|\\.)(yum|aru-akam|edelivery)\\.oracle\\." type=FWD
 add address-list=pppoe-out1 comment=KEYWORD forward-to=119.29.29.29 regexp="(^|\\.)(taobao|qq[a-z0-9]*)\\." type=FWD
 add comment=KEYWORD forward-to=1.0.0.1 regexp="(^|\\.)(google[a-z0-9]*|facebook[a-z0-9]*|blogspot[a-z0-9]*|github[a-z0-9]*)\\." type=FWD
@@ -32,7 +31,7 @@ add comment="Public CDN" forward-to=1.0.0.1 regexp="(^|\\.)(cloudflareinsights|c
 add comment="Public CDN" forward-to=1.0.0.1 regexp="(^|\\.)(jsdelivr|gcorelabs|llnwi|perfops|cachefly|loli)\\." type=FWD
 add comment="Public CDN" forward-to=1.0.0.1 regexp="(^|\\.)(fastly-analytics|cdn77|worldssl|mncdn|qwilt)\\." type=FWD
 add comment="Public CDN" forward-to=1.0.0.1 regexp="(^|\\.)(akadns[a-z0-9]*)\\." type=FWD
-add comment="Apple Services" forward-to=1.0.0.1 regexp="(^|\\.)(icloud|me)\\." type=FWD
+add comment="Apple Services" forward-to=1.0.0.1 regexp="(^|\\.)icloud\\." type=FWD
 add comment="Apple Services" forward-to=1.0.0.1 regexp="(^|\\.)(appsto|appstore|aaplimg|crashlytics|mzstatic)\\." type=FWD
 add comment=Amazon forward-to=1.0.0.1 regexp="(^|\\.)(amazon|amazonaws|kindle|primevideo|pv-cdn|a2z|amazonvideo)\\." type=FWD
 add comment=Amazon forward-to=1.0.0.1 regexp="(^|\\.)(aiv-[a-z0-9]*)\\." type=FWD
@@ -47,7 +46,7 @@ add comment=Company forward-to=1.0.0.1 regexp="(^|\\.)(nvidia|qualcomm|cisco|aru
 add comment=Cloud forward-to=1.0.0.1 regexp="(^|\\.)(awsstatic)\\." type=FWD
 add comment=Cloud forward-to=1.0.0.1 regexp="(^|\\.)(oraclecloud|alicloud|salesforces|sap|workday)\\." type=FWD
 add comment=Cloud forward-to=1.0.0.1 regexp="(^|\\.)(oracleinfinity|trustarc)\\." type=FWD
-add comment=MicroSoft forward-to=1.0.0.1 regexp="(^|\\.)(azure|bing|live|outlook|msn|surface|1drv|microsoft)\\." type=FWD
+add comment=MicroSoft forward-to=1.0.0.1 regexp="(^|\\.)(azure|bing|outlook|msn|surface|1drv|microsoft)\\." type=FWD
 add comment=MicroSoft forward-to=1.0.0.1 regexp="(^|\\.)(azureedge|msauth|[a-z]-msedge|cd20|office|msftncsi)\\." type=FWD
 add comment=MicroSoft forward-to=1.0.0.1 regexp="(^|\\.)(microsoftonline|msecnd|msftauth|skype|onedrive|modpim)\\." type=FWD
 add comment=MicroSoft forward-to=1.0.0.1 regexp="(^|\\.)(msidentity)\\." type=FWD
@@ -64,9 +63,9 @@ add comment="myTV Super/TVB/JOOX" forward-to=1.0.0.1 regexp="(^|\\.)(tvbusa|tvbw
 add comment=BBC forward-to=1.0.0.1 regexp="(^|\\.)(bbc|bbci)\\." type=FWD
 add comment=Netflix forward-to=1.0.0.1 regexp="(^|\\.)(netflix[a-z0-9]*|nflx[a-z0-9]*)\\." type=FWD
 add comment=Netflix forward-to=1.0.0.1 match-subdomain=yes name=fast.com type=FWD
-add comment=HBOMAX forward-to=1.0.0.1 regexp="(^|\\.)(max|branch|brightline|discomax|litix|hbo[a-z0-9]*)\\." type=FWD
+add comment=HBOMAX forward-to=1.0.0.1 regexp="(^|\\.)(branch|brightline|discomax|litix|hbo[a-z0-9]*)\\." type=FWD
 add comment=HBOMAX forward-to=1.0.0.1 match-subdomain=yes name=appsflyer.com type=FWD
-add comment=Disney+ forward-to=1.0.0.1 regexp="(^|\\.)(dssott|disney[a-z0-9]*|disney-[a-z0-9]*|bamgrid|go|adobedtm)\\." type=FWD
+add comment=Disney+ forward-to=1.0.0.1 regexp="(^|\\.)(dssott|disney[a-z0-9]*|disney-[a-z0-9]*|bamgrid|adobedtm)\\." type=FWD
 add comment=Stripe forward-to=1.0.0.1 match-subdomain=yes name=link.com type=FWD
 add comment=Google forward-to=1.0.0.1 regexp="(^|\\.)(youtube|ytimg|1e100cdn)\\." type=FWD
 add comment=Google forward-to=1.0.0.1 regexp="(^|\\.)(android|androidify|appspot|autodraw|blogger)\\." type=FWD
@@ -80,13 +79,13 @@ add comment=Google forward-to=1.0.0.1 regexp="(^|\\.)(getoutline|godoc|golang|gw
 add comment=Google forward-to=1.0.0.1 regexp="(^|\\.)(polymer-project|tensorflow)\\." type=FWD
 add comment=Google forward-to=1.0.0.1 regexp="(^|\\.)(waveprotocol|webmproject|webrtc|whatbrowser)\\." type=FWD
 add comment=Google forward-to=1.0.0.1 regexp="(^|\\.)(material|shattered|recaptcha)\\." type=FWD
-add comment=Google forward-to=1.0.0.1 regexp="(^|\\.)(abc|admin|getmdl)\\." type=FWD
-add comment=Twitter forward-to=1.0.0.1 regexp="(^|\\.)(x|twimg|twitpic|twitter)\\." type=FWD
+add comment=Google forward-to=1.0.0.1 regexp="(^|\\.)(abc|getmdl)\\." type=FWD
+add comment=Twitter forward-to=1.0.0.1 regexp="(^|\\.)(twimg|twitpic|twitter)\\." type=FWD
 add comment=Facebook forward-to=1.0.0.1 regexp="(^|\\.)(messenger|whatsapp|oculus|oculuscdn)\\." type=FWD
 add comment=Facebook forward-to=1.0.0.1 regexp="(^|\\.)(cdninstagram|fb|fbcdn|instagram)\\." type=FWD
 add comment=TikTok forward-to=1.0.0.1 regexp="(^|\\.)(byteoversea|ibytedtos|ipstatp|muscdn|musicaltiktok)\\." type=FWD
 add comment=TikTok forward-to=1.0.0.1 regexp="(^|\\.)(tiktokcdn|tik-tokapi|tiktokv)\\." type=FWD
-add comment=Line forward-to=1.0.0.1 regexp="(^|\\.)(line|line-apps|line-cdn|naver)\\." type=FWD
+add comment=Line forward-to=1.0.0.1 regexp="(^|\\.)(line-apps|line-cdn|naver)\\." type=FWD
 add comment=Crypto forward-to=1.0.0.1 regexp="(^|\\.)(bibox|binance|bitfinex|hbg|okex|coinbase|okx)\\." type=FWD
 add comment=Share forward-to=1.0.0.1 regexp="(^|\\.)(dailymotion|scribd|soundcloud|pixiv|slideshare)\\." type=FWD
 add comment="Search Engine" forward-to=1.0.0.1 regexp="(^|\\.)(duckduckgo|tineye)\\." type=FWD
@@ -110,7 +109,7 @@ add comment=Tools forward-to=1.0.0.1 regexp="(^|\\.)(netsarang|zerossl)\\." type
 add comment=Tools forward-to=1.0.0.1 regexp="(^|\\.)(tmdb|themoviedb)\\." type=FWD
 add comment=Grafana forward-to=1.0.0.1 regexp="(^|\\.)(grafana|intercom|intercomcdn|grafana-ops)\\." type=FWD
 add comment=IP forward-to=1.0.0.1 regexp="(^|\\.)(ipinfo|skk|bgp|ipleak|ipcheck)\\." type=FWD
-add comment=ChatGPT forward-to=1.0.0.1 regexp="(^|\\.)(openai|ai|discord|oaistatic|oaiusercontent)\\." type=FWD
+add comment=ChatGPT forward-to=1.0.0.1 regexp="(^|\\.)(openai|discord|oaistatic|oaiusercontent)\\." type=FWD
 add comment=ChatGPT forward-to=1.0.0.1 regexp="(^|\\.)(featuregates|chatgpt)\\." type=FWD
 add comment=ChatGPT forward-to=1.0.0.1 regexp="(^|\\.)(browser-intake-datadoghq)\\." type=FWD
 add comment=Claude forward-to=1.0.0.1 regexp="(^|\\.)(claude|hsforms|anthropic|claudeusercontent)\\." type=FWD
@@ -157,3 +156,10 @@ add comment="Apple Services" forward-to=1.0.0.1 name=gspe1-ssl.ls.apple.com type
 add comment=Twitter forward-to=1.0.0.1 match-subdomain=yes name=t.co type=FWD
 add comment=Steam forward-to=1.0.0.1 name=media.steampowered.com type=FWD
 add comment=GitHub forward-to=1.0.0.1 name=raw.githubusercontent.com type=FWD
+add comment=MicroSoft forward-to=1.0.0.1 match-subdomain=yes name=live.com type=FWD
+add comment=MicroSoft forward-to=1.0.0.1 match-subdomain=yes name=live.net type=FWD
+add comment="Apple Services" forward-to=1.0.0.1 match-subdomain=yes name=me.com type=FWD
+add comment=HBOMAX forward-to=1.0.0.1 match-subdomain=yes name=max.com type=FWD
+add comment=Disney+ forward-to=1.0.0.1 match-subdomain=yes name=go.com type=FWD
+add comment=Twitter forward-to=1.0.0.1 match-subdomain=yes name=x.com type=FWD
+add comment=Line forward-to=1.0.0.1 match-subdomain=yes name=line.me type=FWD
